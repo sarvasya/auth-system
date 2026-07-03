@@ -1,0 +1,151 @@
+/* ============================================
+   style.css
+   Shared styling for all pages (login, register,
+   dashboard). Kept simple and clean.
+============================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a5af9, #d66efd);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  padding: 32px;
+}
+
+.card h1 {
+  text-align: center;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 24px;
+}
+
+.card p.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #6a5af9;
+}
+
+button.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #6a5af9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button.btn-primary:hover {
+  background: #5747e0;
+}
+
+button.btn-primary:disabled {
+  background: #b3aefc;
+  cursor: not-allowed;
+}
+
+.switch-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+}
+
+.switch-link a {
+  color: #6a5af9;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.switch-link a:hover {
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  display: none;
+}
+
+.message.error {
+  background: #ffe1e1;
+  color: #c53030;
+  display: block;
+}
+
+.message.success {
+  background: #e1ffe6;
+  color: #227a3f;
+  display: block;
+}
+
+.dashboard-card {
+  text-align: center;
+}
+
+.dashboard-card h1 {
+  margin-bottom: 10px;
+}
+
+.dashboard-card p {
+  color: #555;
+  margin-bottom: 24px;
+}
+
+button.btn-logout {
+  background: #e53e3e;
+}
+
+button.btn-logout:hover {
+  background: #c53030;
+}
